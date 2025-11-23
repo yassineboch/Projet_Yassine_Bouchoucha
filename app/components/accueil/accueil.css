@@ -1,0 +1,21 @@
+div {
+  height: 89vh;
+  justify-content: center;
+  text-align: center;
+  background-image: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url('https://www.carthagemagazine.com/wp-content/uploads/2020/12/Bardo-Museum-in-Tunis-Tunisia-2048x1375.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+ p {
+  font-size: 1.2rem;
+}

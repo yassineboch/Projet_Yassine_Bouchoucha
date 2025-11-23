@@ -1,0 +1,16 @@
+<div class="container">
+  <ul class="nav nav-tabs">
+    <li class="nav-item">
+      <a class="nav-link" routerLink="/musees" routerLinkActive="active">Liste des musées</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" routerLink="/dashboard" routerLinkActive="active">Gérer les musées</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" routerLink="/ChangerMdp" routerLinkActive="active">Changer Mot de passe</a>
+    </li>
+        <li class="nav-item">
+      <a class="nav-link" style="color: red;" routerLink="/accueil" routerLinkActive="active" (click)="onDisconnect()">Déconnexion</a>
+    </li>
+  </ul>
+</div>

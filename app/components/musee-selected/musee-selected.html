@@ -1,0 +1,65 @@
+<div class="container">
+<div class="card" [class]="{'carte': musee?.prixEntree | prix }">
+    <img [src]="musee?.photo" class="card-img-top" [alt]="musee?.nom">
+    <div class="card-body">
+      <h2 class="card-title">{{ musee?.nom }}</h2>
+      <p><strong>Localisation :</strong> {{ musee?.localisation }}</p>
+      <p><strong>Date d'ouverture :</strong> {{ musee?.dateOuverture}}</p>
+      <p><strong>Disponibilité : </strong> {{ musee?.open }}</p>
+      <p><strong>Prix d'entrée :</strong> {{ musee?.prixEntree }} DT</p>
+     <strong>To :</strong>
+     <form (ngSumbit)="convert()" [formGroup]="conv">
+     <select formControlName="to">
+      @for(d of devises$ | async ; track $index){
+        <option [value]="d.symbol">{{d.symbol}}</option>
+      }
+     </select>
+     <input type="submit" value="convertir" (click)="convert()" class="btn btn-warning">
+     </form>
+ <div>
+  Le montant converti est : {{montantConverti}}
+ </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <h5>Commentaires</h5>
+      <button class="btn btn-info" (click)="afficherFormulaire()">
+        Ajouter un commentaire
+      </button>
+    </div>
+
+    <ul class="list-group">
+      @for (c of musee?.Comments; track $index) {
+      <li class="list-group-item">
+        <strong>{{ c.nom }}</strong> ({{ c.date }}) : {{ c.message }}
+      </li>
+      }
+
+    </ul>
+  </div>
+
+  @if (form) {
+  <div>
+    <form [formGroup]="museeForm" (ngSubmit)="onSubmit()">
+      <label>Nom</label>
+      <input type="text" formControlName="nom" placeholder="Votre nom">
+      <br>
+      <br>
+      <label>Date</label>
+      <input type="text" formControlName="date">
+      <br>
+      <br>
+      <label>Message</label>
+      <textarea formControlName="message" placeholder="Votre message..."></textarea>
+
+      <div>
+        <input type="submit" value="Ajouter" class="btn btn-success" [disabled]="museeForm.invalid">
+        <input type="button" value="Annuler" class="btn btn-secondary" (click)="afficherFormulaire()">
+      </div>
+    </form>
+  </div>
+  }
+
+</div>

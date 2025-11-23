@@ -1,0 +1,55 @@
+{
+  "musees": [
+    {
+      "id": "1",
+      "nom": "Bardo National Museum",
+      "localisation": "Bardo, Tunis",
+      "photo": "https://carthagemagazine.com/wp-content/uploads/2020/12/Bardo-Museum-in-Tunis-Tunisia-2048x1375.jpg",
+      "dateOuverture": "1888-05-07",
+      "open": true,
+      "prixEntree": 10,
+      "Comments": [
+        {
+          "nom": "Mohamed Ali",
+          "message": "Musée impressionnant avec des mosaïques magnifiques.",
+          "date": "2023-10-12"
+        },
+        {
+          "nom": "Khalil ",
+          "message": "Très bon endroit pour découvrir l’histoire de la Tunisie.",
+          "date": "2025-11-11"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "nom": "Sousse Archaeological Museum",
+      "localisation": "Sousse",
+      "photo": "https://tse4.mm.bing.net/th/id/OIP.d4vzYBtbbvaEdjjdbJ69FAHaJ5?cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "dateOuverture": "1951-01-01",
+      "open": false,
+      "prixEntree": 8,
+      "Comments": [
+        {
+          "nom": "karim",
+          "message": "Les mosaïques romaines sont incroyables!",
+          "date": "2024-12-10"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "nom": "Mahdia Archaeological Museum",
+      "localisation": "Mahdia",
+      "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Mahdia_Museum.jpg/1200px-Mahdia_Museum.jpg",
+      "dateOuverture": "1997-04-04",
+      "open": true,
+      "prixEntree":10,
+      "Comments": []
+    }
+  ],
+  "admin": {
+    "username": "yassine",
+    "password": "bouchoucha"
+  }
+}

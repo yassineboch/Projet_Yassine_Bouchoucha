@@ -1,0 +1,7 @@
+@if (admin != 'connected') {
+    <app-menu></app-menu>
+} 
+@else {
+    <app-menu-admin></app-menu-admin>
+}
+<router-outlet></router-outlet>

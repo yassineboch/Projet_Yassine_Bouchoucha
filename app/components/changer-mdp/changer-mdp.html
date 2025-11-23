@@ -1,0 +1,26 @@
+<div class="container">
+  <h3>Changer le mot de passe</h3>
+  <form [formGroup]="MdpForm" (ngSubmit)="changeMdp()">
+    <div>
+      <label for="oldPwd" class="form-label">Ancien mot de passe</label>
+      <input
+        type="password"
+        class="form-control"
+        formControlName="ancMpd"
+        required
+      />
+    </div>
+
+    <div>
+      <label for="newPwd" class="form-label">Nouveau mot de passe</label>
+      <input
+        type="password"
+        class="form-control"
+        formControlName="novMdp"
+        required
+      />
+    </div>
+    <br>
+    <button type="submit" class="btn btn-primary">Modifier le mot de passe</button>
+  </form>
+</div>

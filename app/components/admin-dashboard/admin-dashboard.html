@@ -1,0 +1,49 @@
+<div class="container">
+  <h2 class="text-center">Gestion des Musées</h2>
+
+  <div class="card">
+    <h4>{{ ok ? 'Modifier Musée' : 'Ajouter Musée' }}</h4>
+    <form [formGroup]="museeForm" (ngSubmit)="submit()">
+      <div>
+        <div><input formControlName="nom" class="form-control" placeholder="Nom"></div>
+        <div><input formControlName="localisation" class="form-control" placeholder="Localisation"></div>
+        <div><input formControlName="photo" class="form-control" placeholder="URL Photo"></div>
+        <div><input type="date" formControlName="dateOuverture" class="form-control"></div>
+        <div><input type="number" formControlName="prixEntree" class="form-control" placeholder="Prix Entrée"></div>
+      </div>
+      <div>
+        <button type="submit" class="btn btn-primary">{{ ok ? 'Modifier' : 'Ajouter' }}</button>
+        <button type="button" class="btn btn-secondary" (click)="cancel()">Annuler</button>
+      </div>
+    </form>
+  </div>
+  <table border="1">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nom</th>
+        <th>Localisation</th>
+        <th>Photo</th>
+        <th>Date Ouverture</th>
+        <th>Prix</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for(m of musees; track $index){
+      <tr>
+        <td>{{ m.id }}</td>
+        <td>{{ m.nom }}</td>
+        <td>{{ m.localisation }}</td>
+        <td><img [src]="m.photo" alt="photo" width="80"></td>
+        <td>{{ m.dateOuverture }}</td>
+        <td>{{ m.prixEntree }}</td>
+        <td>
+          <button class="btn btn-info" (click)="edit(m)">Modifier</button>
+          <button class="btn btn-danger" (click)="delete(m.id)">Supprimer</button>
+        </td>
+      </tr>
+      }
+    </tbody>
+  </table>
+</div>
